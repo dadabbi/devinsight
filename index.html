@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DevInsight Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>DevInsight Pro</h1>
+
+    <p class="subtitle">
+        Advanced GitHub Analytics Dashboard
+    </p>
+
+    <div class="search-box">
+        <input
+            type="text"
+            id="username"
+            placeholder="GitHub Username"
+        >
+
+        <button onclick="searchUser()">
+            Analyze
+        </button>
+    </div>
+
+    <div id="loading" class="loading">
+        Analyzing Developer Profile...
+    </div>
+
+    <div id="profile"></div>
+
+    <div id="stats"></div>
+
+    <div class="chart-container">
+        <canvas id="languageChart"></canvas>
+    </div>
+
+    <div id="repos"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
